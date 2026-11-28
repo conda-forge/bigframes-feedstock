@@ -4,7 +4,7 @@ schema_version: 1
 context:
   name: bigframes
   version: 2.53.0
-  python_min: '3.10'
+  python_min: '3.11'
   python_max: '4.0'
   python_test_max: '3.14'
 
