@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: bigframes
-  version: 2.52.0
+  version: "2.54.0"
   python_min: '3.10'
   python_max: '4.0'
   python_test_max: '3.14'
@@ -14,7 +14,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/bigframes-${{ version }}.tar.gz
-  sha256: 3d4bb80284d63510b26a469b2e35d8ba50ef32e516de3d47b57c6f595f565f53
+  sha256: ea710446b874feb3af99165214f7a8cef3bad1ec5f42547887bc7a4a30a7ae2b
 
 build:
   number: 0
